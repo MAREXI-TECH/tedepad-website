@@ -807,6 +807,10 @@ def write_old_redirects():
     for pre, y, mo, d in sorted(dias):
         write_redirect(f'{pre}index.php/{y}/{mo}/{d}/', T['es' if pre == '/' else 'en']['news'])
     write_redirect('/en/home/', '/en/')
+    # Otras direcciones antiguas que Google tiene como 404 (Search Console, 10/12/2026, P152)
+    write_redirect('/index.php/quienes-somos/', T['es']['who'])
+    write_redirect('/en/index.php/category/research/', T['en']['news'])
+    write_redirect('/2025/04/10/', T['es']['news'])
 
 
 def build():
