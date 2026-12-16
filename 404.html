@@ -140,7 +140,7 @@ section{padding:64px 0}
 </div></header>
 <main>
 <section class="hero small"><div class="wrap"><h1>404</h1><p>La página que busca no existe. · The page you are looking for does not exist.</p><p><a class="btn" href="/">Inicio</a> <a class="btn ghost" href="/en/">Home</a></p></div></section>
-<script>(function(){var p=location.pathname,m={"/en/index.php/products/": "/en/products/", "/personalizar-cookies/": "/politica-de-cookies/", "/en/customize-cookies/": "/en/cookies-policy/"};p=p.replace(/\/index\.php/,'');p=p.replace(/\/(\d{4})\/(\d{2})\/(\d{2})\//,'/');p=p.replace(/\/category\/[^/]+\/?$/,'/'+(p.indexOf('/en/')===0?'en/news/':'noticias/').replace(/^\//,''));if(m[p])p=m[p];if(!/\/$/.test(p))p+='/';if(p!==location.pathname)location.replace(p+location.hash);})();</script>
+<script>(function(){var p=location.pathname,m={"/en/index.php/products/": "/en/products/", "/personalizar-cookies/": "/politica-de-cookies/", "/en/customize-cookies/": "/en/cookies-policy/"};p=p.replace(/\/{2,}/g,'/');p=p.replace(/\/index\.php/,'');p=p.replace(/\/(\d{4})\/(\d{2})\/(\d{2})\//,'/');p=p.replace(/\/category\/[^/]+\/?$/,'/'+(p.indexOf('/en/')===0?'en/news/':'noticias/').replace(/^\//,''));if(m[p])p=m[p];if(!/\/$/.test(p))p+='/';if(p.charAt(0)!=='/'||p.charAt(1)==='/')return;if(p!==location.pathname)location.replace(p+location.hash);})();</script>
 </main>
 <footer class="foot"><div class="wrap foot-in">
   <div><img src="/img/logo-dark.png" alt="TEDEPAD®" width="200" height="50" class="foot-logo">

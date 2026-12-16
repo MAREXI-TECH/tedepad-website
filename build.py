@@ -623,7 +623,7 @@ WRITTEN = set()
 #     3. Es un cambio de código: commit + `bash tools/huella_codigo.sh --update` (ver documentación técnica interna).
 CSP_SCRIPTS = {
     'sha256-8OLQNo+0ITeLpdX9wZWkhYocwJ0tAfmxepRfFv2UEyI=': 'formulario de contacto (pie de todas las páginas: plantillas/pie-*.html)',
-    'sha256-GKnTzhpdeBdn4djT++K/ZVvrjXsF/DsWTs/jEML+YEk=': 'redirección de direcciones antiguas (404.html)',
+    'sha256-hc0Dt2Pc95wmtnp7tbAvO5P+hSH+4JT8V61XULFw3FI=': 'redirección de direcciones antiguas (404.html; sin redirección abierta, P371)',
 }
 # Las páginas públicas no cargan ningún archivo .js: script-src solo admite las huellas de la lista (ni siquiera 'self',
 # para que no se puedan reutilizar los scripts del panel /admin/ desde una página pública).

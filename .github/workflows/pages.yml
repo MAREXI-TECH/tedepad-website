@@ -32,7 +32,7 @@ jobs:
       # Tras cambiar el código de la web: commit, `bash tools/huella_codigo.sh --update` y commit de este archivo.
       - name: Comprobar que solo han cambiado noticias
         env:
-          CODE_TREE: a97eb2feeb7df2bc8436543d32176e620110323d3300cef58e84525f9f7bf10d
+          CODE_TREE: 648bd657801934c0639a587d6f2c746f344cb83e399dc22664fc5a07474a312a
         run: |
           set -euo pipefail
           bad=$(git ls-tree -r -l HEAD -- content/noticias img/noticias | awk '$1!="100644" || $2!="blob" || $4>5000000')
