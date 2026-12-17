@@ -578,7 +578,7 @@ def build_post(n, lang, news):
 
 
 SKIP_TOP = {'.git', '.github', '_site', 'content', 'plantillas', 'tools', 'build.py', 'README.md', '.gitignore',
-            '__pycache__', 'CLAUDE.md'}
+            '__pycache__', 'CLAUDE.md', '.claude', 'IMAGENES.md'}  # IMAGENES.md y .claude: internos, no se publican (P372)
 NEWS_IMG_DIR = os.path.normcase(os.path.join(ROOT, 'img', 'noticias'))
 
 
